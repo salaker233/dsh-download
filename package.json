@@ -1,0 +1,49 @@
+{
+  "name": "dsh-download",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Download progress and task manager for DeepSeek Harness: live progress bars for HTTP downloads, subagent downloads shown under subagent task rows, and passive monitoring of Ollama / HuggingFace / pip cache activity.",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "download-manager",
+    "progress"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./external-watch": "./external-watch.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "external-watch.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/host.test.mjs && node test/external-watch.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

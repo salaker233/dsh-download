@@ -1,0 +1,6 @@
+# dsh-download: Host plugin + Web client module.
+# Install: link this directory into a DSH profile and add it to dsh.profile.bundles
+# (or use Plugins > Add plugin with this directory).
+- insert:
+    - id: dsh-download
+      name: dsh-download

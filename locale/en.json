@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Download progress & task manager",
+    "description": "Live download progress for DeepSeek Harness: progress bars under the composer, on the download_file tool row, and under subagent task rows. Pause, resume, retry, cancel, and remove tasks, plus passive monitoring of Ollama, HuggingFace, and pip cache activity.",
+    "detail": "docs/DETAIL.md"
+  }
+}

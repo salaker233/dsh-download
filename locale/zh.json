@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "下载进度可视化与任务管理器",
+    "description": "DSH 下载进度可视化与任务管理器：download_file 下载时在输入框下方、工具行和子代理任务条下实时显示进度与归属；支持暂停/继续/重试/取消/删除；被动监听 Ollama、HuggingFace、pip 等外部渠道的缓存下载。",
+    "detail": "docs/DETAIL.md"
+  }
+}
